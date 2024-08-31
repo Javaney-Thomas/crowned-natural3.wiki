@@ -1,0 +1,1 @@
+The aim of recreating this project is to have it be light on servers and mobile-friendly, which is why Tailwind was chosen as the CSS framework and Vite as the development environment.
